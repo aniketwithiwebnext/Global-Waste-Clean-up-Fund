@@ -1,0 +1,6 @@
+{
+  "name": "Global Waste Cleanup Fund",
+  "description": "Professional waste management, recycling, and community environmental cleanup services in Kitchener, Ontario, Canada.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
